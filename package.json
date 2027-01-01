@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@vitest/utils": "^3.2.4",
-    "jsdom": "^26.1.0"
+    "jsdom": "^31.3.0"
   },
   "devDependencies": {
     "@types/jsdom": "^21.1.7",
